@@ -1,0 +1,10 @@
+{
+  "description": "Una libreta virtual de cumpleaños invita a dejar mensajes para Amellai y permite registrarse o iniciar sesión con nombre y correo.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
